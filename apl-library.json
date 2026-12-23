@@ -1,0 +1,20 @@
+{
+  "name": "ddxdb",
+  "package": "ddxdb[datafusion]",
+  "version": "1.0.0",
+  "title": "مكتبة ddxdb للغة APL",
+  "description": "مكتبة ddxdb للغة APL. كلمات عربية للغة APL تلف حزمة ddxdb.",
+  "entry": "ddxdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ddxdb[datafusion]"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ddxdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ddxdb"
+}
