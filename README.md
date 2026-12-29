@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة ddxdb للغة APL
 
 مكتبة ddxdb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ddxdb`.
