@@ -1,6 +1,6 @@
 {
   "name": "ddxdb",
-  "package": "ddxdb[datafusion]",
+  "package": "ddxdb",
   "version": "1.0.0",
   "title": "مكتبة ddxdb للغة APL",
   "description": "مكتبة ddxdb للغة APL. كلمات عربية للغة APL تلف حزمة ddxdb.",
